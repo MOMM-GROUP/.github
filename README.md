@@ -1,7 +1,7 @@
-## Hi there welcome to MoralAuthority, a Passion Project 👋 🙋‍♀️ 
+## Hi there welcome to MOMM 👋 🙋‍♀️ 
 
 > ⚠️ **Important Note**  
-> This codebase reflects a **previous version** of Moral Authority, when it was being built as a multivendor ethical marketplace.  
+> This codebase reflects a **previous version** of MOMM, when it was being built as a multivendor ethical marketplace.  
 > As of **June 2025**, we’ve **pivoted** to a protocol-first architecture focused on decentralized trust verification, AI agent alignment, and federated product data.  
 >
 > While the UI and backend in this repo are no longer actively maintained, we’re keeping it public as a record of our journey — and we’ll link new repos here as they launch.
@@ -21,9 +21,9 @@ With MOMM, we aim to give consumers tools to shop by what they value — not jus
 
 ---
 
-# Moral Authority 🧠🌱
+# MOMM 🧠🌱
 
-**Moral Authority** is building the internet’s trust layer for ethical commerce.  
+**MOMM** is building the internet’s trust layer for ethical commerce.  
 We're evolving from a multi-vendor marketplace into a federated platform for:
 
 - Verifying ethical claims  
