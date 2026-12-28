@@ -2,7 +2,7 @@
 
 > ⚠️ **Important Note**  
 > This codebase reflects a **previous version** of MOMM, when it was being built as a multivendor ethical marketplace.  
-> As of **June 2025**, we’ve **pivoted** to a protocol-first architecture focused on decentralized trust verification, AI agent alignment, and federated product data.  
+> As of **June 2025**, we’ve **pivoted** to a protocol-first architecture focused on decentralized trust verification, values alignment, and federated product data.  
 >
 > While the UI and backend in this repo are no longer actively maintained, we’re keeping it public as a record of our journey — and we’ll link new repos here as they launch.
 >
@@ -64,7 +64,7 @@ We’re currently building:
   Smart contracts + subgraph infrastructure for verified certifications and claims
 
 - **LENS** = *Layer for Ethical Networked Scores*  
-  AI-generated trust scoring personalized to each user’s values
+  Trust scoring based on the values each user chooses
 
 ---
 
@@ -98,7 +98,7 @@ We welcome engineers, product thinkers, and researchers interested in:
 
 - Decentralized identity & verifiability  
 - Subgraph and certification schema design  
-- Multi-agent architecture & ethical AI tooling
+- Ethical data and product-matching tools
 
 📩 DM or [open an issue](#) to say hello.
 
